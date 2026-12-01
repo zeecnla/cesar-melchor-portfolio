@@ -39,3 +39,6 @@ export const HERO_SUBHEADLINE =
   'I replace paper forms, spreadsheets, and manual data entry with simple apps your team will actually use.';
 
 export const TRUST_LINE = '9+ years building secure software for government and enterprise.';
+
+/** Meta Pixel ID for the ads landing page. The pixel loads only when this is set. */
+export const META_PIXEL_ID = process.env.NEXT_PUBLIC_META_PIXEL_ID || '';
