@@ -1,11 +1,11 @@
 {
-  "name": "Cesar Melchor - Full-Stack Developer",
+  "name": "Cesar Melchor - Custom Software & Workflow Automation",
   "short_name": "CM",
-  "description": "Professional full-stack developer specializing in React, Next.js, Node.js, and modern web technologies.",
+  "description": "Custom business software and workflow automation for small and mid-size businesses, nonprofits, and schools in Los Angeles.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",
-  "theme_color": "#667eea",
+  "theme_color": "#0369a1",
   "icons": [
     {
       "src": "/apple-touch-icon.png",
@@ -24,4 +24,3 @@
     }
   ]
 }
-
