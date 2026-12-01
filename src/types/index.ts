@@ -64,14 +64,3 @@ export interface Testimonial {
   };
   rating: number;
 }
-
-export interface ContactForm {
-  name: string;
-  email: string;
-  company?: string;
-  projectType: string;
-  budget: string;
-  timeline: string;
-  message: string;
-}
-
