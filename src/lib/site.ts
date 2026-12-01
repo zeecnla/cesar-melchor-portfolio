@@ -29,12 +29,6 @@ export const PROJECT_STARTING_PRICE = '';
 export const LINKEDIN_URL = 'https://www.linkedin.com/in/cesarmelchor/';
 export const GITHUB_URL = 'https://github.com/zeecnla';
 
-export const PERSONAL_LINKS = [
-  { name: 'X (Twitter)', url: 'https://twitter.com/zeecnla' },
-  { name: 'YouTube', url: 'https://www.youtube.com/@zeecnla' },
-  { name: 'Twitch', url: 'https://www.twitch.tv/zeecnla' },
-];
-
 export const HERO_SUBHEADLINE =
   'I replace paper forms, spreadsheets, and manual data entry with simple apps your team will actually use.';
 

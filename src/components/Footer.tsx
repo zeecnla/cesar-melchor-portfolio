@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { Github, Linkedin, Mail } from 'lucide-react';
 import CurrentYear from './CurrentYear';
-import { CONTACT_EMAIL, GITHUB_URL, LINKEDIN_URL, PERSONAL_LINKS } from '@/lib/site';
+import { CONTACT_EMAIL, GITHUB_URL, LINKEDIN_URL } from '@/lib/site';
 
 const professionalLinks = [
   { name: 'LinkedIn', url: LINKEDIN_URL, icon: Linkedin },
@@ -81,7 +81,7 @@ const Footer = () => {
         </div>
 
         {/* Bottom bar */}
-        <div className="border-t border-neutral-800 py-6 px-4 space-y-4 text-sm text-neutral-300">
+        <div className="border-t border-neutral-800 py-6 px-4 text-sm text-neutral-300">
           <div className="flex flex-col md:flex-row items-center justify-between gap-4">
             <p>
               © <CurrentYear /> Cesar Melchor. All rights reserved.
@@ -99,17 +99,6 @@ const Footer = () => {
               </li>
             </ul>
           </div>
-          <p className="text-center md:text-left text-neutral-400">
-            <span className="mr-2">Personal:</span>
-            {PERSONAL_LINKS.map((link, i) => (
-              <span key={link.name}>
-                {i > 0 && <span aria-hidden="true"> · </span>}
-                <a href={link.url} target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors underline-offset-4 hover:underline">
-                  {link.name}
-                </a>
-              </span>
-            ))}
-          </p>
         </div>
       </div>
     </footer>
