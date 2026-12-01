@@ -121,7 +121,7 @@ const NotFound = () => {
               About Me
             </Link>
             <Link href="/#case-study" className="text-primary-600 hover:text-primary-700 transition-colors">
-              Projects
+              Case Study
             </Link>
             <Link href="/#contact" className="text-primary-600 hover:text-primary-700 transition-colors">
               Contact
