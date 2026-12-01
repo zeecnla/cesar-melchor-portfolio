@@ -155,7 +155,7 @@ const Projects = ({ projects = [] }: ProjectsProps) => {
   );
 
   return (
-    <section id="projects" className="section-padding bg-white" role="main" aria-label="Featured projects section">
+    <section id="case-study" className="section-padding bg-white" aria-label="Featured projects section">
       <div className="container-custom">
         <motion.div
           ref={ref}

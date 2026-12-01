@@ -20,7 +20,7 @@ const Navbar = () => {
 
   const navItems = [
     { name: 'About', href: '#about', icon: User },
-    { name: 'Projects', href: '#projects', icon: Briefcase },
+    { name: 'Case Study', href: '#case-study', icon: Briefcase },
     { name: 'Contact', href: '#contact', icon: MessageCircle },
   ];
 
