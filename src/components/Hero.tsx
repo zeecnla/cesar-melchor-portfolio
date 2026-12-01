@@ -32,7 +32,7 @@ const Hero = () => {
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-            <a {...bookingLinkProps} className="btn-primary text-lg px-8 py-4 inline-flex items-center gap-2">
+            <a {...bookingLinkProps()} className="btn-primary text-lg px-8 py-4 inline-flex items-center gap-2">
               <CalendarDays className="w-5 h-5" aria-hidden="true" />
               Book a free 20-minute call
             </a>

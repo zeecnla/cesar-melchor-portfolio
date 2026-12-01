@@ -19,7 +19,7 @@ const CaseStudySection = () => {
           <p className="text-neutral-700 mb-6 max-w-2xl mx-auto">
             Tell me how it works today. I&apos;ll tell you what I&apos;d automate first and what it would cost.
           </p>
-          <a {...bookingLinkProps} className="btn-primary text-lg px-8 py-4 inline-block">
+          <a {...bookingLinkProps()} className="btn-primary text-lg px-8 py-4 inline-block">
             Book a free 20-minute call
           </a>
         </div>

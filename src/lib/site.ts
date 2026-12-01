@@ -10,13 +10,15 @@ export const CONTACT_EMAIL = 'hello@cesarmelchor.me';
 /** Booking page (Calendly, Cal.com, etc.). When unset, booking CTAs scroll to the contact form. */
 export const BOOKING_URL = process.env.NEXT_PUBLIC_BOOKING_URL || '';
 
-/** Where "Book a free 20-minute call" buttons point. */
-export const BOOKING_HREF = BOOKING_URL || '#contact';
-
-/** Props for a booking link: external URLs open in a new tab. */
-export const bookingLinkProps = BOOKING_URL
-  ? { href: BOOKING_URL, target: '_blank', rel: 'noopener noreferrer' }
-  : { href: '#contact' };
+/**
+ * Props for a "Book a free 20-minute call" link. External booking URLs open in
+ * a new tab; without one, the link falls back to the contact form.
+ */
+export function bookingLinkProps(fallbackHref = '#contact') {
+  return BOOKING_URL
+    ? { href: BOOKING_URL, target: '_blank', rel: 'noopener noreferrer' }
+    : { href: fallbackHref };
+}
 
 /**
  * TODO(Cesar): starting project price, e.g. '$3,000'. While empty, the pricing

@@ -91,7 +91,7 @@ export default function RootLayout({
       <body className="min-h-screen bg-gradient-to-br from-neutral-50 to-primary-50">
         <div className="flex flex-col min-h-screen">
           <Navbar />
-          <main className="flex-grow">
+          <main id="main" className="flex-grow">
             {children}
           </main>
           <Footer />

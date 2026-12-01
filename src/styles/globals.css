@@ -7,6 +7,11 @@
   html {
     scroll-behavior: smooth;
   }
+
+  /* Keep anchored sections clear of the fixed header. */
+  [id] {
+    scroll-margin-top: 5rem;
+  }
   
   body {
     font-family: 'Inter', system-ui, sans-serif;

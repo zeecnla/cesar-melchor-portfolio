@@ -309,7 +309,7 @@ const ContactForm = ({ source }: ContactFormProps) => {
       {BOOKING_URL && (
       <div className="mt-8 p-6 bg-gradient-to-r from-primary-50 to-secondary-50 rounded-xl text-center">
         <p className="font-semibold text-neutral-800 mb-3">Prefer to talk?</p>
-        <a {...bookingLinkProps} className="btn-outline inline-flex items-center gap-2">
+        <a {...bookingLinkProps()} className="btn-outline inline-flex items-center gap-2">
           <CalendarDays className="w-5 h-5" aria-hidden="true" />
           Book a free 20-minute call
         </a>

@@ -59,7 +59,7 @@ const Services = () => {
 
         <p className="text-center text-neutral-700 mt-12">
           {PROJECT_STARTING_PRICE && <>Projects typically start at {PROJECT_STARTING_PRICE}. </>}
-          <a {...bookingLinkProps} className="font-semibold text-primary-700 underline underline-offset-4 hover:text-primary-800">
+          <a {...bookingLinkProps()} className="font-semibold text-primary-700 underline underline-offset-4 hover:text-primary-800">
             Book a call
           </a>{' '}
           for a fixed-price quote.

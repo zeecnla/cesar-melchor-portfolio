@@ -1,168 +1,116 @@
-'use client';
-
-import { motion } from 'framer-motion';
 import Link from 'next/link';
-import { Github, Twitter, Youtube, Twitch, Mail} from 'lucide-react';
+import { Github, Linkedin, Mail } from 'lucide-react';
 import CurrentYear from './CurrentYear';
+import { CONTACT_EMAIL, GITHUB_URL, LINKEDIN_URL, PERSONAL_LINKS } from '@/lib/site';
+
+const professionalLinks = [
+  { name: 'LinkedIn', url: LINKEDIN_URL, icon: Linkedin },
+  { name: 'GitHub', url: GITHUB_URL, icon: Github },
+  { name: 'Email', url: `mailto:${CONTACT_EMAIL}`, icon: Mail },
+];
+
+const quickLinks = [
+  { name: 'Services', href: '/#services' },
+  { name: 'Case Study', href: '/#case-study' },
+  { name: 'About', href: '/#about' },
+  { name: 'Contact', href: '/#contact' },
+];
 
 const Footer = () => {
-  const socialLinks = [
-    {
-      name: 'GitHub',
-      url: 'https://github.com/zeecnla',
-      icon: Github,
-      color: 'hover:text-neutral-800',
-    },
-    {
-      name: 'Twitter',
-      url: 'https://twitter.com/zeecnla',
-      icon: Twitter,
-      color: 'hover:text-blue-400',
-    },
-    {
-      name: 'YouTube',
-      url: 'https://www.youtube.com/@zeecnla',
-      icon: Youtube,
-      color: 'hover:text-red-500',
-    },
-    {
-      name: 'Twitch',
-      url: 'https://www.twitch.tv/zeecnla',
-      icon: Twitch,
-      color: 'hover:text-purple-500',
-    },
-    {
-      name: 'Email',
-      url: 'mailto:hello@cesarmelchor.me',
-      icon: Mail,
-      color: 'hover:text-primary-500',
-    },
-  ];
-
-  const quickLinks = [
-    { name: 'About', href: '#about' },
-    { name: 'Case Study', href: '#case-study' },
-    { name: 'Contact', href: '#contact' },
-  ];
-
-  const scrollToSection = (href: string) => {
-    const element = document.querySelector(href);
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
-    }
-  };
-
   return (
     <footer className="bg-neutral-900 text-white">
       <div className="container-custom">
         <div className="py-16 px-4">
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {/* Brand Section */}
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-10">
+            {/* Brand */}
             <div className="lg:col-span-2">
-              <motion.div
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6 }}
-                viewport={{ once: true }}
-              >
-                <Link href="/" className="flex items-center space-x-2 mb-4">
-                  <div className="w-8 h-8 bg-gradient-to-r from-primary-500 to-secondary-500 rounded-lg flex items-center justify-center">
-                    <span className="text-white font-bold text-sm">CM</span>
-                  </div>
-                  <span className="font-display font-bold text-xl">Cesar Melchor</span>
-                </Link>
-                <p className="text-neutral-400 mb-6 max-w-md leading-relaxed">
-                  Full-stack developer passionate about creating exceptional digital experiences. 
-                  Let&apos;s build something amazing together.
-                </p>
-                <div className="flex space-x-4">
-                  {socialLinks.map((social) => (
-                    <motion.a
-                      key={social.name}
-                      href={social.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      whileHover={{ scale: 1.1 }}
-                      whileTap={{ scale: 0.95 }}
-                      className={`w-10 h-10 bg-neutral-800 rounded-lg flex items-center justify-center text-neutral-400 transition-colors ${social.color}`}
+              <Link href="/" className="inline-flex items-center gap-2 mb-4">
+                <span className="w-8 h-8 bg-gradient-to-r from-primary-600 to-secondary-600 rounded-lg flex items-center justify-center" aria-hidden="true">
+                  <span className="text-white font-bold text-sm">CM</span>
+                </span>
+                <span className="font-display font-bold text-xl">Cesar Melchor</span>
+              </Link>
+              <p className="text-neutral-300 mb-6 max-w-md leading-relaxed">
+                Custom business software and workflow automation for small and mid-size businesses,
+                nonprofits, and schools.
+              </p>
+              <ul className="flex gap-3">
+                {professionalLinks.map((link) => (
+                  <li key={link.name}>
+                    <a
+                      href={link.url}
+                      {...(link.url.startsWith('http') ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+                      aria-label={link.name}
+                      className="w-11 h-11 bg-neutral-800 rounded-lg flex items-center justify-center text-neutral-300 hover:text-white hover:bg-neutral-700 transition-colors"
                     >
-                      <social.icon size={20} />
-                    </motion.a>
-                  ))}
-                </div>
-              </motion.div>
+                      <link.icon size={20} aria-hidden="true" />
+                    </a>
+                  </li>
+                ))}
+              </ul>
             </div>
 
-            {/* Quick Links */}
-            <div>
-              <motion.div
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.1 }}
-                viewport={{ once: true }}
-              >
-                <h3 className="font-display font-semibold text-lg mb-4">Quick Links</h3>
-                <ul className="space-y-3">
-                  {quickLinks.map((link) => (
-                    <li key={link.name}>
-                      <button
-                        onClick={() => scrollToSection(link.href)}
-                        className="text-neutral-400 hover:text-white transition-colors"
-                      >
-                        {link.name}
-                      </button>
-                    </li>
-                  ))}
-                </ul>
-              </motion.div>
-            </div>
+            {/* Quick links */}
+            <nav aria-label="Footer">
+              <h2 className="font-display font-semibold text-lg mb-4">Quick Links</h2>
+              <ul className="space-y-3">
+                {quickLinks.map((link) => (
+                  <li key={link.name}>
+                    <Link href={link.href} className="text-neutral-300 hover:text-white transition-colors">
+                      {link.name}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
 
-            {/* Contact Info */}
+            {/* Contact */}
             <div>
-              <motion.div
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.2 }}
-                viewport={{ once: true }}
-              >
-                <h3 className="font-display font-semibold text-lg mb-4">Get in Touch</h3>
-                <div className="space-y-3">
-                  <div className="flex items-center space-x-2 text-neutral-400">
-                    <Mail size={16} />
-                    <span>hello@cesarmelchor.me</span>
-                  </div>
-                  <div className="text-neutral-400">
-                    <div>Available for freelance projects</div>
-                    <div>Remote & Los Angeles, CA</div>
-                  </div>
-                </div>
-              </motion.div>
+              <h2 className="font-display font-semibold text-lg mb-4">Get in Touch</h2>
+              <ul className="space-y-3 text-neutral-300">
+                <li>
+                  <a href={`mailto:${CONTACT_EMAIL}`} className="hover:text-white transition-colors">
+                    {CONTACT_EMAIL}
+                  </a>
+                </li>
+                <li>Phone: available upon request</li>
+                <li>Los Angeles, CA &amp; remote</li>
+              </ul>
             </div>
           </div>
         </div>
 
-        {/* Bottom Bar */}
-        <motion.div
-          initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          transition={{ duration: 0.6, delay: 0.3 }}
-          viewport={{ once: true }}
-          className="border-t border-neutral-800 py-6 px-4"
-        >
-          <div className="flex flex-col md:flex-row items-center justify-between space-y-4 md:space-y-0">
-            <p className="text-neutral-400">
+        {/* Bottom bar */}
+        <div className="border-t border-neutral-800 py-6 px-4 space-y-4 text-sm text-neutral-300">
+          <div className="flex flex-col md:flex-row items-center justify-between gap-4">
+            <p>
               © <CurrentYear /> Cesar Melchor. All rights reserved.
             </p>
-            <div className="flex items-center space-x-6 text-sm text-neutral-400">
-              <Link href="/privacy" className="hover:text-white transition-colors">
-                Privacy Policy
-              </Link>
-              <Link href="/terms" className="hover:text-white transition-colors">
-                Terms of Service
-              </Link>
-            </div>
+            <ul className="flex items-center gap-6">
+              <li>
+                <Link href="/privacy" className="hover:text-white transition-colors">
+                  Privacy Policy
+                </Link>
+              </li>
+              <li>
+                <Link href="/terms" className="hover:text-white transition-colors">
+                  Terms of Service
+                </Link>
+              </li>
+            </ul>
           </div>
-        </motion.div>
+          <p className="text-center md:text-left text-neutral-400">
+            <span className="mr-2">Personal:</span>
+            {PERSONAL_LINKS.map((link, i) => (
+              <span key={link.name}>
+                {i > 0 && <span aria-hidden="true"> · </span>}
+                <a href={link.url} target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors underline-offset-4 hover:underline">
+                  {link.name}
+                </a>
+              </span>
+            ))}
+          </p>
+        </div>
       </div>
     </footer>
   );
