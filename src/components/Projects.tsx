@@ -192,7 +192,7 @@ const Projects = ({ projects = [] }: ProjectsProps) => {
               Have a Project in Mind?
             </h3>
             <p className="text-neutral-600 mb-6 max-w-2xl mx-auto">
-              I'm always excited to work on new challenges. Let's discuss how we can bring your ideas to life.
+              I&apos;m always excited to work on new challenges. Let&apos;s discuss how we can bring your ideas to life.
             </p>
             <motion.button
               whileHover={{ scale: 1.05 }}

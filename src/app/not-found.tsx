@@ -73,8 +73,8 @@ const NotFound = () => {
             <span className="gradient-text">Oops! Are you lost?</span>
           </h1>
           <p className="text-lg text-neutral-600 mb-6">
-            The page you're looking for seems to have wandered off into the digital void. 
-            Don't worry, even the best developers get lost sometimes! 🚀
+            The page you&apos;re looking for seems to have wandered off into the digital void. 
+            Don&apos;t worry, even the best developers get lost sometimes! 🚀
           </p>
         </motion.div>
 
@@ -82,7 +82,7 @@ const NotFound = () => {
         <motion.div variants={itemVariants} className="mb-8">
           <div className="bg-white/80 backdrop-blur-sm rounded-2xl p-6 shadow-lg border border-white/20">
             <p className="text-neutral-700 italic">
-              "Translation is not a neutral act. It is an act of interpretation, of making choices about meaning." 
+              &quot;Translation is not a neutral act. It is an act of interpretation, of making choices about meaning.&quot; 
               <br />
               <span className="text-sm text-neutral-500">- R.F. Kuang, Babel (probably about debugging code)</span>
             </p>
@@ -120,7 +120,7 @@ const NotFound = () => {
             <Link href="/#about" className="text-primary-600 hover:text-primary-700 transition-colors">
               About Me
             </Link>
-            <Link href="/#projects" className="text-primary-600 hover:text-primary-700 transition-colors">
+            <Link href="/#case-study" className="text-primary-600 hover:text-primary-700 transition-colors">
               Projects
             </Link>
             <Link href="/#contact" className="text-primary-600 hover:text-primary-700 transition-colors">
@@ -133,11 +133,11 @@ const NotFound = () => {
         <motion.div variants={itemVariants} className="mt-12">
           <div className="bg-gradient-to-r from-primary-100 to-secondary-100 rounded-xl p-4">
             <p className="text-sm text-neutral-700">
-              <span className="font-mono text-primary-600">// How did we get here?</span> 
+              <span className="font-mono text-primary-600">{"// How did we get here?"}</span> 
               <br />
-              You've stumbled into the digital equivalent of a hidden room. 
+              You&apos;ve stumbled into the digital equivalent of a hidden room. 
               Maybe you took a wrong turn, or maybe the universe just wanted you to see this message. 
-              Either way, you're here now, and that's pretty cool! 🎯
+              Either way, you&apos;re here now, and that&apos;s pretty cool! 🎯
             </p>
             <div className="mt-3 pt-3 border-t border-primary-200">
               <p className="text-xs font-mono text-primary-500">

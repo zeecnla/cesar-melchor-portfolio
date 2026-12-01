@@ -2,11 +2,10 @@
 
 import { motion } from 'framer-motion';
 import Link from 'next/link';
-import { Github, Twitter, Youtube, Twitch, Mail, Heart } from 'lucide-react';
+import { Github, Twitter, Youtube, Twitch, Mail} from 'lucide-react';
+import CurrentYear from './CurrentYear';
 
 const Footer = () => {
-  const currentYear = new Date().getFullYear();
-
   const socialLinks = [
     {
       name: 'GitHub',
@@ -74,7 +73,7 @@ const Footer = () => {
                 </Link>
                 <p className="text-neutral-400 mb-6 max-w-md leading-relaxed">
                   Full-stack developer passionate about creating exceptional digital experiences. 
-                  Let's build something amazing together.
+                  Let&apos;s build something amazing together.
                 </p>
                 <div className="flex space-x-4">
                   {socialLinks.map((social) => (
@@ -151,11 +150,9 @@ const Footer = () => {
           className="border-t border-neutral-800 py-6 px-4"
         >
           <div className="flex flex-col md:flex-row items-center justify-between space-y-4 md:space-y-0">
-            <div className="flex items-center space-x-2 text-neutral-400">
-              <span>© {currentYear} Cesar Melchor. Made with</span>
-              <Heart className="w-4 h-4 text-red-500 fill-current" />
-              <span>and Next.js</span>
-            </div>
+            <p className="text-neutral-400">
+              © <CurrentYear /> Cesar Melchor. All rights reserved.
+            </p>
             <div className="flex items-center space-x-6 text-sm text-neutral-400">
               <Link href="/privacy" className="hover:text-white transition-colors">
                 Privacy Policy

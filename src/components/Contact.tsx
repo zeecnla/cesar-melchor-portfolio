@@ -141,10 +141,10 @@ const Contact = () => {
           {/* Section Header */}
           <motion.div variants={itemVariants} className="text-center mb-16">
             <h2 className="text-3xl sm:text-4xl font-display font-bold mb-4">
-              <span className="gradient-text">Let's Work Together</span>
+              <span className="gradient-text">Let&apos;s Work Together</span>
             </h2>
             <p className="text-lg text-neutral-600 max-w-2xl mx-auto">
-              Ready to bring your ideas to life? Let's discuss your project and create something amazing together.
+              Ready to bring your ideas to life? Let&apos;s discuss your project and create something amazing together.
             </p>
           </motion.div>
 
@@ -154,7 +154,7 @@ const Contact = () => {
               <div>
                 <h3 className="text-2xl font-display font-semibold mb-6">Get in Touch</h3>
                 <p className="text-neutral-600 mb-8 leading-relaxed">
-                  With 8+ years of development experience, I can handle everything from simple 3-4 page websites 
+                  With 9+ years of development experience, I can handle everything from simple 3-4 page websites 
                   to complex enterprise applications. Whether you need a basic business website, SEO optimization, 
                   or a full-scale system integration, I have the expertise to deliver exactly what you need.
                 </p>
@@ -198,7 +198,7 @@ const Contact = () => {
                 <h4 className="font-semibold text-neutral-800 mb-2">Response Time</h4>
                 <p className="text-neutral-600 text-sm">
                   I typically respond to all inquiries within 24 hours. For urgent projects, 
-                  feel free to mention it in your message and I'll prioritize your request.
+                  feel free to mention it in your message and I&apos;ll prioritize your request.
                 </p>
               </div>
             </motion.div>
@@ -360,7 +360,7 @@ const Contact = () => {
                     className="flex items-center space-x-2 text-accent-600 bg-accent-50 p-4 rounded-lg"
                   >
                     <CheckCircle className="w-5 h-5" />
-                    <span>Message sent successfully! I'll get back to you within 24 hours.</span>
+                    <span>Message sent successfully! I&apos;ll get back to you within 24 hours.</span>
                   </motion.div>
                 )}
 

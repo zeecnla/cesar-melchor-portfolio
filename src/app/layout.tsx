@@ -35,8 +35,6 @@ export default function RootLayout({
         <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
         <link rel="manifest" href="/site.webmanifest" />
         <meta name="theme-color" content="#667eea" />
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <meta name="language" content="en" />
         <meta name="geo.region" content="US-CA" />
         <meta name="geo.placename" content="Los Angeles" />
         <meta name="geo.position" content="34.0522;-118.2437" />
@@ -49,7 +47,7 @@ export default function RootLayout({
               '@type': 'Person',
               name: 'Cesar Melchor',
               jobTitle: 'Enterprise Full-Stack Developer',
-              description: 'Professional full-stack developer with 8+ years of experience specializing in ASP.NET MVC, React, Next.js, and enterprise system integration.',
+              description: 'Professional full-stack developer with 9+ years of experience specializing in ASP.NET MVC, React, Next.js, and enterprise system integration.',
               url: 'https://cesarmelchor.me',
               sameAs: [
                 'https://twitter.com/zeecnla',

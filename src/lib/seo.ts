@@ -6,21 +6,18 @@ interface SEOProps {
   url?: string;
   image?: string;
   type?: string;
-  keywords?: string[];
 }
 
 export const generateMetadata = ({
   title = 'Cesar Melchor - Enterprise Full-Stack Developer & SEO Expert',
-  description = 'Professional full-stack developer with 8+ years of experience. Specializing in simple websites, SEO optimization, ASP.NET MVC, React, Next.js, and enterprise applications. Available for projects of all sizes.',
+  description = 'Professional full-stack developer with 9+ years of experience. Specializing in simple websites, SEO optimization, ASP.NET MVC, React, Next.js, and enterprise applications. Available for projects of all sizes.',
   url = 'https://cesarmelchor.me',
   image = '/images/og-image.png',
   type = 'website' as const,
-  keywords = ['simple website developer', 'business website', 'SEO optimization', 'enterprise developer', 'full-stack developer', 'ASP.NET MVC', 'React', 'Next.js', 'SQL Server', 'system integration', 'custom solutions', 'web development', 'consulting', 'freelance developer', 'web design', 'search engine optimization']
 }: SEOProps = {}): Metadata => {
   return {
     title,
     description,
-    keywords: keywords.join(', '),
     authors: [{ name: 'Cesar Melchor' }],
     creator: 'Cesar Melchor',
     publisher: 'Cesar Melchor',
@@ -69,9 +66,9 @@ export const generateMetadata = ({
         'max-snippet': -1,
       },
     },
-    verification: {
-      google: process.env.GOOGLE_SITE_VERIFICATION,
-    },
+    ...(process.env.GOOGLE_SITE_VERIFICATION
+      ? { verification: { google: process.env.GOOGLE_SITE_VERIFICATION } }
+      : {}),
   };
 };
 

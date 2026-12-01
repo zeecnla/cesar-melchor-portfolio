@@ -65,7 +65,7 @@ const PageLoading = () => {
         >
           <div className="bg-white/80 backdrop-blur-sm rounded-xl p-4 shadow-lg border border-white/20 max-w-md mx-auto">
             <p className="text-sm text-neutral-600 italic">
-              "Good things come to those who wait... and have fast internet! 🚀"
+              &quot;Good things come to those who wait... and have fast internet! 🚀&quot;
             </p>
           </div>
         </motion.div>

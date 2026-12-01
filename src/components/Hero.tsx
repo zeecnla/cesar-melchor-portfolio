@@ -44,7 +44,7 @@ const Hero = () => {
             className="mb-6"
           >
             <span className="inline-block px-4 py-2 bg-primary-100 text-primary-700 rounded-full text-sm font-medium mb-4">
-              👋 Hello, I'm Cesar!
+              👋 Hello, I&apos;m Cesar!
             </span>
           </motion.div>
 
@@ -68,7 +68,7 @@ const Hero = () => {
             className="text-lg sm:text-xl text-neutral-600 mb-8 max-w-2xl mx-auto leading-relaxed"
           >
             From simple 3-4 page websites to complex enterprise applications, I create modern, scalable solutions 
-            using React, Next.js, ASP.NET MVC, and more. Let's turn your ideas into digital reality.
+            using React, Next.js, ASP.NET MVC, and more. Let&apos;s turn your ideas into digital reality.
           </motion.p>
 
           {/* Stats */}
@@ -80,7 +80,7 @@ const Hero = () => {
           >
             <div className="flex items-center space-x-2 text-neutral-600">
               <Code className="w-5 h-5 text-primary-500" />
-              <span className="font-medium">8+ Years Experience</span>
+              <span className="font-medium">9+ Years Experience</span>
             </div>
             <div className="flex items-center space-x-2 text-neutral-600">
               <Zap className="w-5 h-5 text-secondary-500" />

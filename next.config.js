@@ -1,5 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // A stray lockfile in the home directory confuses Next's root detection.
+  outputFileTracingRoot: __dirname,
   images: {
     domains: ['images.ctfassets.net', 'res.cloudinary.com'],
     formats: ['image/webp', 'image/avif'],

@@ -80,7 +80,7 @@ const Navbar = () => {
               onClick={() => scrollToSection('#contact')}
               className="btn-primary"
             >
-              Let's Work Together
+              Let&apos;s Work Together
             </motion.button>
           </div>
 
@@ -124,7 +124,7 @@ const Navbar = () => {
                   onClick={() => scrollToSection('#contact')}
                   className="btn-primary w-full"
                 >
-                  Let's Work Together
+                  Let&apos;s Work Together
                 </motion.button>
               </div>
             </motion.div>

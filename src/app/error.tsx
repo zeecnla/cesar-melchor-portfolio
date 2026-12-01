@@ -84,7 +84,7 @@ const Error = ({ error, reset }: ErrorProps) => {
           </h1>
           <p className="text-lg text-neutral-600 mb-6">
             Oops! It looks like our code decided to take an unexpected coffee break. 
-            Don't worry, even the best developers encounter bugs! 🐛
+            Don&apos;t worry, even the best developers encounter bugs! 🐛
           </p>
         </motion.div>
 
@@ -109,7 +109,7 @@ const Error = ({ error, reset }: ErrorProps) => {
         <motion.div variants={itemVariants} className="mb-8">
           <div className="bg-white/80 backdrop-blur-sm rounded-2xl p-6 shadow-lg border border-white/20">
             <p className="text-neutral-700 italic">
-              "The best error messages are the ones that make you laugh before you cry." 
+              &quot;The best error messages are the ones that make you laugh before you cry.&quot; 
               <br />
               <span className="text-sm text-neutral-500">- Every developer ever</span>
             </p>
@@ -162,7 +162,7 @@ const Error = ({ error, reset }: ErrorProps) => {
         <motion.div variants={itemVariants} className="mt-12">
           <div className="bg-gradient-to-r from-red-100 to-orange-100 rounded-xl p-4">
             <p className="text-sm text-neutral-700">
-              <span className="font-mono text-red-600">// Error Handler:</span> 
+              <span className="font-mono text-red-600">{"// Error Handler:"}</span> 
               <br />
               This error has been logged and will be investigated. 
               Thanks for your patience while we debug this! 🛠️
