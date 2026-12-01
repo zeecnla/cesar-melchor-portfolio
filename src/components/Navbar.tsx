@@ -19,6 +19,7 @@ const Navbar = () => {
   }, []);
 
   const navItems = [
+    { name: 'Services', href: '#services', icon: Code },
     { name: 'About', href: '#about', icon: User },
     { name: 'Case Study', href: '#case-study', icon: Briefcase },
     { name: 'Contact', href: '#contact', icon: MessageCircle },
