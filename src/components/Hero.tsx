@@ -16,7 +16,7 @@ const Hero = () => {
       <div className="container-custom relative z-10 px-4">
         <div className="text-center max-w-4xl mx-auto">
           <p className="inline-block px-4 py-2 bg-primary-100 text-primary-800 rounded-full text-sm font-medium mb-6">
-            Cesar Melchor · Freelance developer · Los Angeles &amp; remote
+            Freelance developer · Los Angeles &amp; remote
           </p>
 
           <h1
